@@ -1,0 +1,39 @@
+/* .section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: blue;
+} */
+/* 
+table {
+    width: 100%;
+    background-color: white;
+    border-collapse: collapse;
+}
+table tr:nth-child(even){
+    background-color: #FFF;
+}
+table tr:nth-child(odd){
+    background-color: #f9f9f9;
+}
+table th{
+    height: 30px;
+    background-color: #ddd;
+    
+    border: 1px solid black;
+}
+table td{
+    height: 35px;
+    border: 1px solid black;
+    padding: 10px;
+}
+table td button{
+    margin-left: 10px;
+    padding: 5px;
+}
+
+.content{
+    width: calc(100% - 200px);
+    background-color: red;
+} */

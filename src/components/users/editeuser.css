@@ -1,0 +1,11 @@
+input ,
+select {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius:8px;
+    width: 100%;
+    text-transform: capitalize;
+}
+label{
+    text-transform: capitalize;
+}

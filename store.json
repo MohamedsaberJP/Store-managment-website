@@ -1,0 +1,90 @@
+{
+"users" : [  
+  {
+    "id": "Sincere@april.biz",
+    "username": "Bret",
+    "email": "Sincere@april.biz",
+    "password":"ccfwefwfw",
+    "address": "Kulas Light",
+    "phone": "1-770-736-8031 x56442",
+    "category":"admin"
+  },
+  {
+    "id": "Shanna@melissa.tv",
+    "username": "Antonette",
+    "email": "Shanna@melissa.tv",
+    "password":"ccfwefwfw",
+    "address": "Victor Plains",
+    "phone": "010-692-6593 x09125",
+    "category":"special-user"
+  },
+  {
+    "id": "hello@gmail.com",
+    "username": "user1",
+    "email": "hello@gmail.com",
+    "password":"ccfwefwfw",
+    "address": "Sohag",
+    "phone": "2 011 4210 9946",
+    "category":"user"
+  }],
+
+  "products" :[
+    {
+        "id":1,
+        "name":"labtop",
+        "category":"electronic",
+        "amount":"200",
+        "purchase_price" : "4000",
+        "selling_price" : "5000",
+        "adding_date":"September 15, 2025, 10:28:51 am"
+    },
+    {
+        "id":2,
+        "name":"phone",
+        "category":"electronic",
+        "amount":"50",
+        "purchase_price" : "4500",
+        "selling_price" : "5500",
+        "adding_date":"October 15, 2022, 10:28:51 am"
+    },
+    {
+        "id":3,
+        "name":"iphone",
+        "category":"electronic",
+        "amount":"10",
+        "purchase_price" : "6000",
+        "selling_price" : "7000",
+        "adding_date":"Mai 15, 2023, 10:28:51 am"
+    },
+    {
+        "id":4,
+        "name":"monikeer",
+        "category":"beauty",
+        "amount":"10",
+        "purchase_price" : "200",
+        "selling_price" : "300",
+        "adding_date":"Mai 15, 2023, 10:28:51 am"
+    }
+  ],
+  "categories":[
+    {"id":1, "category" :"food"},
+    {"id":2,"category" :"electronic"},
+    {"id":3,"category" :"beauty"}
+],
+"sales" :[
+    {
+        "id":1,
+        "name":"labtop",
+        "amount":"1",
+        "all_price" : "5000",
+        "selling_date":"9/15/2025, 10:28:41 PM"
+    },
+    {
+        "id":2,
+        "name":"phone",
+        "amount":"1",
+        "all_price" : "5500",
+        "selling_date":"4/1/2024, 10:28:41 PM"
+    }
+]
+}

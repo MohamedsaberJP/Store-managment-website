@@ -1,0 +1,9 @@
+table th,
+table td{
+    border: 1px solid;
+    padding: 5px;
+    min-width: fit-content;
+}
+table th{
+    background-color: gray;
+}
