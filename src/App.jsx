@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Route, Routes } from "react-router-dom";
 import { Aside } from "./Alwaysexcist/Aside.jsx";
 import { Header } from "./Alwaysexcist/header.jsx";
@@ -18,13 +19,21 @@ import Users from "./pages/Users";
 import Showusers from "./components/users/Showusers.jsx";
 import Adduser from "./components/users/adduser.jsx";
 import Editeuser from "./components/users/editeuser.jsx";
+import Login from "./pages/loginpage.jsx";
 
 function App() {
-  return (
+  let [Islogged , setIslogged] = useState(false);
+
+  return (<>
+    {!Islogged 
+    ? <Routes>
+        <Route path="/" element={<Login setIslogged={setIslogged}/>} />
+      </Routes>
+    : 
     <div className="">
       <Aside />
       <div className="ml-20 md:ml-50 ">
-        <Header />
+        <Header setIslogged={setIslogged} Islogged={Islogged}/>
 
         <Routes>
           <Route path="/" element={<Home />} />
@@ -49,8 +58,9 @@ function App() {
           <Route path="reports" element={<Sales />} />
         </Routes>
       </div>
-    </div>
-  );
+    </div>}
+  </>)
+
 }
 
 export default App;

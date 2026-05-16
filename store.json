@@ -1,6 +1,15 @@
 {
 "users" : [  
   {
+    "id": "mohamed11saber99@gmail.com",
+    "username": "admin",
+    "email": "mohamed11saber99@gmail.com",
+    "password":"admin",
+    "address": "sohag , Egypt",
+    "phone": "20 114 210 9946",
+    "category":"admin"
+  },
+  {
     "id": "Sincere@april.biz",
     "username": "Bret",
     "email": "Sincere@april.biz",
